@@ -60,3 +60,5 @@ the executable through resources.qrc.
 - **Is a two-way road one edge?** No, it is two directed edges, one in each list.
 - **Where is STL/Qt used?** The core uses std::string for names only. The UI uses Qt widgets
   to display data; the graph never depends on them.
+  ## Contributors
+- Mostafa Mahmoud
